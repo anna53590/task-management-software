@@ -28,7 +28,7 @@ The application is intended for students and busy individuals who need a straigh
 * **Architecture:** small modular application
 * **Persistence:** local JSON storage
 
-## Current Scope
+## Out of Current Scope
 
 This application is intentionally focused on lightweight personal task tracking.
 It does **not** currently include:
